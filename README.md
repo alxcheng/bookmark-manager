@@ -2,6 +2,12 @@
 
 A minimalist start page for your bookmarks, built around a liquid-glass look. Every link and folder is a rounded tile that you can place anywhere on a grid. Folders can hold other folders, and editing is meant to be quick.
 
+![Bookmark Manager with a custom wallpaper](docs/wallpaper.jpg)
+
+| Default background, dark | Default background, light |
+| --- | --- |
+| ![Dark mode](docs/dark.jpg) | ![Light mode](docs/light.jpg) |
+
 ## Features
 
 - **Free-form grid:** drag tiles into any cell and leave gaps where you like.
